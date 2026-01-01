@@ -1,0 +1,63 @@
+[0m10:38:08.920403 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000139FC259A60>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000139FC35F1A0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000139F9C35340>]}
+
+
+============================== 10:38:09.096541 | c8b4800e-bd63-4f25-b24d-ce91d9d8e9e4 ==============================
+[0m10:38:09.096541 [info ] [MainThread]: Running with dbt=1.11.2
+[0m10:38:09.096541 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'profiles_dir': 'C:\\Users\\Acer\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'invocation_command': 'dbt init', 'use_colors': 'True', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m10:38:09.743478 [info ] [MainThread]: Creating dbt configuration folder at C:\Users\Acer\.dbt
+[0m10:38:36.873123 [debug] [MainThread]: Starter project path: C:\Users\Acer\Desktop\data_engineering_full\.venv\Lib\site-packages\dbt\include\starter_project
+[0m10:38:36.931461 [info ] [MainThread]: 
+Your new dbt project "dbt_snowflake_project" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m10:38:36.937911 [info ] [MainThread]: Setting up your profile.
+[0m10:39:00.926183 [debug] [MainThread]: Snowflake adapter: Setting snowflake.connector to ERROR (file logging only)
+[0m10:39:00.926693 [debug] [MainThread]: Snowflake adapter: Setting botocore to ERROR (file logging only)
+[0m10:39:00.926693 [debug] [MainThread]: Snowflake adapter: Setting boto3 to ERROR (file logging only)
+[0m10:44:05.031992 [info ] [MainThread]: Profile dbt_snowflake_project written to C:\Users\Acer\.dbt\profiles.yml using target's profile_template.yml and your supplied values. Run 'dbt debug' to validate the connection.
+[0m10:44:05.035689 [debug] [MainThread]: Command `dbt init` succeeded at 10:44:05.035689 after 356.55 seconds
+[0m10:44:05.036690 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000139FC36E720>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000139FE8AA1B0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000139FEE60CE0>]}
+[0m10:44:05.037688 [debug] [MainThread]: Flushing usage events
+[0m10:44:05.691032 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m18:23:39.389270 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000263BBA985F0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000263BBA996A0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000263BBA9A870>]}
+
+
+============================== 18:23:39.404916 | 202d3185-29fd-4c4a-8aae-466f2716270e ==============================
+[0m18:23:39.404916 [info ] [MainThread]: Running with dbt=1.11.2
+[0m18:23:39.404916 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'empty': 'False', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\Acer\\.dbt', 'use_colors': 'True', 'indirect_selection': 'eager', 'invocation_command': 'dbt run --select models/demo', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m18:23:39.404916 [error] [MainThread]: Encountered an error:
+Runtime Error
+  No dbt_project.yml found at expected path C:\Users\Acer\Desktop\data_engineering_full\dbt_project.yml
+  Verify that each entry within packages.yml (and their transitive dependencies) contains a file named dbt_project.yml
+  
+[0m18:23:39.404916 [debug] [MainThread]: Command `dbt run` failed at 18:23:39.404916 after 0.54 seconds
+[0m18:23:39.404916 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000263BC8FAAE0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000263BC89E960>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000263BBC61DF0>]}
+[0m18:23:39.404916 [debug] [MainThread]: Flushing usage events
+[0m18:23:41.361352 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m07:36:52.144480 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001D86114F890>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001D86114C530>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001D86114D2B0>]}
+
+
+============================== 07:36:52.154733 | 59f60cde-5dc1-4cb4-a785-fcdd452a482d ==============================
+[0m07:36:52.154733 [info ] [MainThread]: Running with dbt=1.11.2
+[0m07:36:52.155729 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'False', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\Acer\\.dbt', 'indirect_selection': 'eager', 'invocation_command': 'dbt snapshot', 'use_colors': 'True', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m07:36:52.156753 [error] [MainThread]: Encountered an error:
+Runtime Error
+  No dbt_project.yml found at expected path C:\Users\Acer\Desktop\data_engineering_full\dbt_project.yml
+  Verify that each entry within packages.yml (and their transitive dependencies) contains a file named dbt_project.yml
+  
+[0m07:36:52.157728 [debug] [MainThread]: Command `dbt snapshot` failed at 07:36:52.157728 after 0.38 seconds
+[0m07:36:52.157728 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001D86194AA80>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001D86136B380>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001D861961070>]}
+[0m07:36:52.158890 [debug] [MainThread]: Flushing usage events
+[0m07:36:53.615282 [debug] [MainThread]: An error was encountered while trying to flush usage events
